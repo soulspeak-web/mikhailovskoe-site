@@ -1,6 +1,6 @@
 export const spaceImages = {
   house: { image: "estate.webp", title: "Главный дом" },
-  estate: { image: "estate-front.webp", title: "Вид со стороны парка" },
+  estate: { image: "estate-front.webp", title: "Главный дом со стороны парка" },
   park: {
     image: "park.webp",
     title: "Аллея парка",
@@ -94,7 +94,7 @@ export const projectSpaces = [
     summary: "Прогулки, экскурсии и культурные события под открытым небом.",
     detail:
       "Проект опирается на историческую планировку парка. Геометрические аллеи регулярной части переходят в извилистые дорожки пейзажной. У белокаменной лестницы предусмотрен амфитеатр для кинопоказов.",
-    gallery: ["park", "plan", "estate"],
+    gallery: ["park", "plan"],
   },
   {
     id: "chronicle",

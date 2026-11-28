@@ -305,6 +305,8 @@ export function SpaceDetail() {
           </figure>
         )}
 
+        {["main", "wing", "park"].includes(slug) && (
+
         <section className="section">
           <SectionHeading
             title={
@@ -316,7 +318,17 @@ export function SpaceDetail() {
 
           {space.gallery?.length ? (
             
-<div className={slug === "main" || slug === "wing" ? "main-gallery-wide" : ""}>
+
+<div
+  className={
+    slug === "park"
+      ? "main-gallery-wide park-gallery-wide"
+      : ["main", "wing"].includes(slug)
+        ? "main-gallery-wide"
+        : ""
+  }
+>
+
   <Gallery
    items={slug === "wing" ? space.gallery.slice(0, 3) : space.gallery}
     hideCardSources
@@ -329,6 +341,7 @@ export function SpaceDetail() {
             <Placeholder label="Нужны план помещения и фотографии пространства" />
           )}
         </section>
+        )}
 
         {events.length > 0 && (
           <section className="section">
